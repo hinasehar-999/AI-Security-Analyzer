@@ -1,0 +1,275 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+    background:#0b1120;
+    color:#fff;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:1100px;
+    background:#1e293b;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+}
+
+h1{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#cbd5e1;
+    margin-bottom:30px;
+    line-height:1.6;
+}
+
+/* Dashboard Cards */
+
+.stats{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    flex:1;
+    min-width:180px;
+    background:#273449;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+.card h2{
+    color:#10b981;
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+.card p{
+    color:#cbd5e1;
+}
+
+/* Upload */
+
+.uploadTitle{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+#fileInput{
+    width:100%;
+    margin-bottom:20px;
+    color:white;
+}
+
+/* Textarea */
+
+textarea{
+    width:100%;
+    height:220px;
+    background:#111827;
+    color:white;
+    border:2px solid transparent;
+    border-radius:15px;
+    padding:18px;
+    font-size:16px;
+    resize:vertical;
+    outline:none;
+    transition:.3s;
+}
+
+textarea:focus{
+    border-color:#3b82f6;
+}
+
+/* Character Count */
+
+#charCount{
+    color:#94a3b8;
+    margin-top:8px;
+}
+
+/* Buttons */
+
+.buttonGroup{
+    display:flex;
+    gap:12px;
+    margin-top:20px;
+    flex-wrap:wrap;
+}
+
+.buttonGroup button{
+    flex:1;
+    min-width:140px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    color:white;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.buttonGroup button:nth-child(1){
+    background:#10b981;
+}
+
+.buttonGroup button:nth-child(2){
+    background:#2563eb;
+}
+
+.buttonGroup button:nth-child(3){
+    background:#7c3aed;
+}
+
+.buttonGroup button:nth-child(4){
+    background:#ef4444;
+}
+
+.buttonGroup button:nth-child(5){
+    background:#f59e0b;
+}
+
+.buttonGroup button:hover{
+    transform:translateY(-3px);
+    filter:brightness(1.1);
+}
+
+/* Risk */
+
+#riskLevel{
+    text-align:center;
+    font-size:40px;
+    font-weight:bold;
+    margin:25px 0;
+}
+
+/* Score */
+
+#scoreCard{
+    background:#273449;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+}
+
+.progress{
+    width:100%;
+    height:20px;
+    background:#475569;
+    border-radius:30px;
+    overflow:hidden;
+    margin-top:15px;
+}
+
+#progressBar{
+    height:100%;
+    width:0%;
+    border-radius:30px;
+    transition:width .6s ease;
+    background:linear-gradient(90deg,#22c55e,#facc15,#ef4444);
+}
+
+#scoreText{
+    text-align:center;
+    margin-top:12px;
+}
+
+/* Loading */
+
+#loading{
+    text-align:center;
+    margin-top:20px;
+    color:#38bdf8;
+}
+
+/* Time */
+
+#timeTaken{
+    margin-top:15px;
+    color:#38bdf8;
+    font-weight:bold;
+}
+
+/* Report */
+
+.resultHeading{
+    margin-top:30px;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+#result{
+    margin-top:15px;
+    background:#111827;
+    border-radius:15px;
+    padding:25px;
+    max-height:450px;
+    overflow:auto;
+    white-space:pre-wrap;
+    line-height:1.8;
+    border:1px solid #334155;
+}
+
+/* Analysis Count */
+
+#analysisCount{
+    text-align:center;
+    margin-top:20px;
+    color:#94a3b8;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#3b82f6;
+    border-radius:20px;
+}
+
+@media(max-width:768px){
+
+    .buttonGroup{
+        flex-direction:column;
+    }
+
+    .stats{
+        flex-direction:column;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    #riskLevel{
+        font-size:30px;
+    }
+
+}

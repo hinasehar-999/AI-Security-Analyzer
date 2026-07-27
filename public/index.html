@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Security Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🛡 AI Security Analyzer</h1>
+
+    <p class="subtitle">
+        AI-powered vulnerability detection for IPs, URLs, log files,
+        email headers, JSON data, and scan reports.
+    </p>
+
+    <!-- Dashboard -->
+    <div class="stats">
+
+        <div class="card">
+            <h2 id="analysisCountCard">0</h2>
+            <p>Total Analyses</p>
+        </div>
+
+        <div class="card">
+            <h2 id="riskStatus">Safe</h2>
+            <p>Risk Status</p>
+        </div>
+
+        <div class="card">
+            <h2 id="scoreDisplay">0</h2>
+            <p>Threat Score</p>
+        </div>
+
+    </div>
+
+    <h3 id="analysisCount">Total Analyses : 0</h3>
+
+    <label class="uploadTitle">
+        📂 Upload Scan File
+    </label>
+
+    <input type="file" id="fileInput">
+
+    <textarea
+        id="userInput"
+        placeholder="Paste IP Address, URL, Nmap Scan, Log File, Email Header or JSON..."
+    ></textarea>
+
+    <p id="charCount">Characters : 0</p>
+
+    <div class="buttonGroup">
+
+        <button onclick="analyzeData()">🔍 Analyze</button>
+
+        <button onclick="downloadReport()">📄 PDF</button>
+
+        <button onclick="copyReport()">📋 Copy</button>
+
+        <button onclick="clearData()">🗑 Clear</button>
+
+        <button onclick="loadSample()">📂 Sample</button>
+
+    </div>
+
+    <div id="riskLevel"></div>
+
+    <div id="loading" style="display:none;">
+        <h2>🔍 AI is analyzing...</h2>
+    </div>
+
+    <div id="scoreCard" style="display:none;">
+
+        <h2>🛡 Threat Score</h2>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <h3 id="scoreText"></h3>
+
+    </div>
+
+    <p id="timeTaken"></p>
+
+    <h2 class="resultHeading">
+        🤖 AI Security Report
+    </h2>
+
+    <div id="result"></div>
+    <footer>
+© 2026 AI Security Analyzer | Developed by Aneela Fatima
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
